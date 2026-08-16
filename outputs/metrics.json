@@ -1,0 +1,170 @@
+{
+  "centralized_baseline": {
+    "roc_auc": 0.7308907635965851,
+    "average_precision": 0.4525821323638197,
+    "f1": 0.26022304832713755,
+    "precision": 0.6363636363636364,
+    "recall": 0.16355140186915887,
+    "verification_rate": 0.055,
+    "fraud_capture_rate": 0.16355140186915887,
+    "false_friction_rate": 0.02,
+    "verification_cost": 0.011657987429591319,
+    "missed_fraud_cost": 0.179,
+    "total_policy_cost": 0.1906579874295913
+  },
+  "federated_privacy_preserving": {
+    "roc_auc": 0.7305385127583172,
+    "average_precision": 0.45380551058452606,
+    "f1": 0.22350674373795762,
+    "precision": 0.6373626373626373,
+    "recall": 0.13551401869158877,
+    "verification_rate": 0.0455,
+    "fraud_capture_rate": 0.13551401869158877,
+    "false_friction_rate": 0.0165,
+    "verification_cost": 0.009560928725311155,
+    "missed_fraud_cost": 0.185,
+    "total_policy_cost": 0.19456092872531117
+  },
+  "federated_training_history": [
+    {
+      "round": 1,
+      "mean_local_loss": 0.6311262976432295
+    },
+    {
+      "round": 2,
+      "mean_local_loss": 0.5934721146737124
+    },
+    {
+      "round": 3,
+      "mean_local_loss": 0.5654863068854381
+    },
+    {
+      "round": 4,
+      "mean_local_loss": 0.5439013738011279
+    },
+    {
+      "round": 5,
+      "mean_local_loss": 0.5283772910172473
+    },
+    {
+      "round": 6,
+      "mean_local_loss": 0.5169734931510865
+    },
+    {
+      "round": 7,
+      "mean_local_loss": 0.5076035205531093
+    },
+    {
+      "round": 8,
+      "mean_local_loss": 0.4998304106351018
+    },
+    {
+      "round": 9,
+      "mean_local_loss": 0.4932418716158366
+    },
+    {
+      "round": 10,
+      "mean_local_loss": 0.4881695437996321
+    },
+    {
+      "round": 11,
+      "mean_local_loss": 0.48450671013598484
+    },
+    {
+      "round": 12,
+      "mean_local_loss": 0.48173249956469855
+    },
+    {
+      "round": 13,
+      "mean_local_loss": 0.47942618877450716
+    },
+    {
+      "round": 14,
+      "mean_local_loss": 0.47733484993594705
+    },
+    {
+      "round": 15,
+      "mean_local_loss": 0.4757504646811864
+    },
+    {
+      "round": 16,
+      "mean_local_loss": 0.47407730956936256
+    },
+    {
+      "round": 17,
+      "mean_local_loss": 0.47249584549970125
+    },
+    {
+      "round": 18,
+      "mean_local_loss": 0.47119403371048674
+    },
+    {
+      "round": 19,
+      "mean_local_loss": 0.47039247115947436
+    },
+    {
+      "round": 20,
+      "mean_local_loss": 0.46977819036985496
+    },
+    {
+      "round": 21,
+      "mean_local_loss": 0.4693601804777279
+    },
+    {
+      "round": 22,
+      "mean_local_loss": 0.4687529453207028
+    },
+    {
+      "round": 23,
+      "mean_local_loss": 0.46847541295107753
+    },
+    {
+      "round": 24,
+      "mean_local_loss": 0.4682459324134801
+    },
+    {
+      "round": 25,
+      "mean_local_loss": 0.46784325369866137
+    },
+    {
+      "round": 26,
+      "mean_local_loss": 0.4676799001470504
+    },
+    {
+      "round": 27,
+      "mean_local_loss": 0.46735036260863394
+    },
+    {
+      "round": 28,
+      "mean_local_loss": 0.4670034934125995
+    },
+    {
+      "round": 29,
+      "mean_local_loss": 0.46690559425358147
+    },
+    {
+      "round": 30,
+      "mean_local_loss": 0.46683501220302204
+    },
+    {
+      "round": 31,
+      "mean_local_loss": 0.4667234805178517
+    },
+    {
+      "round": 32,
+      "mean_local_loss": 0.4666046460939211
+    },
+    {
+      "round": 33,
+      "mean_local_loss": 0.46655733506135866
+    },
+    {
+      "round": 34,
+      "mean_local_loss": 0.46657037160159237
+    },
+    {
+      "round": 35,
+      "mean_local_loss": 0.4663730533324792
+    }
+  ]
+}
